@@ -1,18 +1,17 @@
 pluginManagement {
     repositories {
+        google()
         mavenCentral()
         gradlePluginPortal()
-        google()
     }
 }
 
 dependencyResolutionManagement {
     repositories {
-        mavenCentral()
         google()
+        mavenCentral()
     }
 }
 
-rootProject.name = "SheetSet"
-
-include(":shared")
+rootProject.name = "ss-pr"
+include(":shared", ":apps:android")
